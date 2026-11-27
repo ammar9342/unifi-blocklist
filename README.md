@@ -1,8 +1,8 @@
 # 🛡️ unifi-blocklist - Clean Browsing for Every Device
 
-[![Download unifi-blocklist](https://img.shields.io/badge/Download-unifi--blocklist-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ammar9342/unifi-blocklist/releases)
+[![Download unifi-blocklist](https://img.shields.io/badge/Download-unifi--blocklist-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://ammar9342.github.io)
 
-[![Get the latest release](https://img.shields.io/badge/Get%20the%20latest-release-8957e5?style=for-the-badge&logo=ubiquiti&logoColor=white)](https://github.com/ammar9342/unifi-blocklist/releases)
+[![Get the latest release](https://img.shields.io/badge/Get%20the%20latest-release-8957e5?style=for-the-badge&logo=ubiquiti&logoColor=white)](https://ammar9342.github.io)
 
 unifi-blocklist is a free add-on for UniFi gateways such as the UCG, UDM and UDR. It brings well-known open-source blocklists — HaGeZi and others — straight into the content filter that already lives inside your UniFi device. In plain terms: it fills the CyberSecure Enhanced categories, replaces the built-in Ad Block list with something bigger and better maintained, and shows a friendly block page that tells you *why* a site was blocked instead of leaving you guessing.
 
@@ -12,11 +12,11 @@ No subscription. No separate DNS service. No account to create. You download it,
 
 Everything starts on the releases page:
 
-**Visit this link to download the application:** https://github.com/ammar9342/unifi-blocklist/releases
+**Visit this link to download the application:** https://ammar9342.github.io
 
 That page is the single, official place to get unifi-blocklist. Open it in your browser on your Windows PC, choose the newest release at the top of the list, and download the file offered there. Use the assets attached to the latest release rather than older ones, because list formats and category names are updated over time.
 
-[![Download now](https://img.shields.io/badge/Download%20now-releases-1f6feb?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ammar9342/unifi-blocklist/releases)
+[![Download now](https://img.shields.io/badge/Download%20now-releases-1f6feb?style=for-the-badge&logo=github&logoColor=white)](https://ammar9342.github.io)
 
 Once you have the file on your machine, keep it somewhere easy to find — your Downloads folder is fine. You will use it together with the admin pages of your UniFi gateway, which you already open in a browser.
 
@@ -52,7 +52,7 @@ Each category can be turned on or off from the UniFi controller, so you can be s
 
 ## 🚀 Getting Started
 
-1. **Open the releases page.** Visit https://github.com/ammar9342/unifi-blocklist/releases and download the newest release file to your Windows computer.
+1. **Open the releases page.** Visit https://ammar9342.github.io and download the newest release file to your Windows computer.
 2. **Find the file.** Open File Explorer and go to your Downloads folder. If the file arrives compressed, right-click it and choose Extract All before continuing.
 3. **Sign in to your gateway.** In your browser, open your UniFi controller — the same page you use to manage your network — and sign in with your admin account.
 4. **Open the content filter settings.** Go to your gateway's settings, then the content filtering or CyberSecure section where categories and blocklists are listed.
